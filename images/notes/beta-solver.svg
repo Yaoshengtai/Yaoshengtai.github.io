@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#fff4e6"/>
+  <!-- wall panels -->
+  <g stroke="#ffe0b8" stroke-width="2">
+    <line x1="100" y1="0" x2="100" y2="250"/><line x1="200" y1="0" x2="200" y2="250"/><line x1="300" y1="0" x2="300" y2="250"/>
+    <line x1="0" y1="83" x2="400" y2="83"/><line x1="0" y1="166" x2="400" y2="166"/>
+  </g>
+  <!-- off-route holds -->
+  <g fill="#ffc078">
+    <ellipse cx="55" cy="55" rx="11" ry="8"/><ellipse cx="340" cy="120" rx="10" ry="8"/>
+    <ellipse cx="70" cy="150" rx="9" ry="7"/><ellipse cx="335" cy="215" rx="11" ry="8"/>
+    <ellipse cx="120" cy="225" rx="9" ry="7"/><ellipse cx="350" cy="40" rx="9" ry="7"/>
+  </g>
+  <!-- planned moves (the beta) -->
+  <g fill="none" stroke="#e8590c" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 8">
+    <path d="M226 64 Q 250 45 262 30"/>
+    <path d="M156 84 Q 175 55 210 34"/>
+  </g>
+  <!-- route holds -->
+  <g fill="#e8590c">
+    <ellipse cx="226" cy="64" rx="13" ry="9"/>
+    <ellipse cx="156" cy="84" rx="13" ry="9"/>
+    <ellipse cx="160" cy="206" rx="12" ry="8"/>
+    <ellipse cx="236" cy="190" rx="12" ry="8"/>
+    <ellipse cx="210" cy="34" rx="11" ry="8" opacity="0.55"/>
+  </g>
+  <!-- top hold + flag -->
+  <ellipse cx="266" cy="28" rx="14" ry="10" fill="#d9480f"/>
+  <path d="M276 22 L276 2 M276 3 L294 9 L276 15 Z" fill="#d9480f" stroke="#d9480f" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- climber -->
+  <g stroke="#343a40" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M196 148 L 202 104"/>
+    <path d="M202 106 L 222 88 L 226 66"/>
+    <path d="M200 108 L 172 104 L 158 86"/>
+    <path d="M196 148 L 172 170 L 162 204"/>
+    <path d="M196 148 L 226 160 L 236 188"/>
+  </g>
+  <circle cx="207" cy="86" r="13" fill="#343a40"/>
+  <!-- move order -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+    <circle cx="186" cy="24" r="12" fill="#e8590c"/><text x="186" y="29.5" fill="#fff">1</text>
+    <circle cx="244" cy="12" r="12" fill="#e8590c"/><text x="244" y="17.5" fill="#fff">2</text>
+  </g>
+</svg>
