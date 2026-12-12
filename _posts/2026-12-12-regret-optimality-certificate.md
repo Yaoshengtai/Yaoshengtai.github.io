@@ -14,6 +14,8 @@ related: false
 comments: false
 ---
 
+# Regret as an Optimality Certificate for Stochastic Optimization
+
 ![Regret as an optimality certificate](/images/notes/regret-certificate.svg){: .post-cover}
 
 Coming soon.
