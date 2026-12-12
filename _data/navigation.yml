@@ -12,7 +12,7 @@ main:
   - title: "Home"
     url: /about/  
      
-  - title: "Publication"
+  - title: "Publications"
     url: /research/
 
   - title: "Blog"
