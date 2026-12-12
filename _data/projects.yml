@@ -1,7 +1,6 @@
 # Projects shown in the "Playground" section of /blog/.
-# image: path under /images/ ; url: live site ; repo: source code
+# image: path under /images/ ; url: site opened when the card is clicked
 - title: "Beta Solver"
   description: "Finds the best way to climb a route, using optimization."
   image: notes/beta-solver.svg
   url: https://yaoshengtai.github.io/beta-solver/
-  repo: https://github.com/Yaoshengtai/beta-solver
