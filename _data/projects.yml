@@ -1,0 +1,13 @@
+# Projects shown in the "Playground" section of /blog/.
+# image: path under /images/ ; url: live site ; repo: source code
+- title: "Beta Solver"
+  description: "Finds the best way to climb a route, using optimization."
+  image: notes/beta-solver.svg
+  url: https://yaoshengtai.github.io/beta-solver/
+  repo: https://github.com/Yaoshengtai/beta-solver
+
+- title: "arXiv Radar"
+  description: "Finds new arXiv papers related to my research."
+  image: notes/lattice-radar.svg
+  url: https://yaoshengtai.github.io/lattice-arxiv-radar/
+  repo: https://github.com/Yaoshengtai/lattice-arxiv-radar

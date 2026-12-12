@@ -14,6 +14,9 @@ main:
      
   - title: "Publication"
     url: /research/
+
+  - title: "Blog"
+    url: /blog/
     
   - title: "Curriculum Vitae"
     url: /files/CV/CV_website_May_2026.pdf
@@ -21,8 +24,6 @@ main:
   - title: "More"
     url: /more/
         
-  # - title: "Blog"
-  #   url: /blog/
 
     
   # - title: "Guide"
