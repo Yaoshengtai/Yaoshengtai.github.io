@@ -146,9 +146,11 @@ $blog-radius: 12px;
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  color: var(--global-text-color) !important;
+  text-decoration: none !important;
 
-  a { text-decoration: none; }
-  &:hover .project-card__title { color: var(--global-link-color); }
+  &:hover .project-card__title { color: var(--global-link-color) !important; }
+  &:hover .project-card__arrow { transform: translate(2px, -2px); opacity: 1; }
 }
 
 .project-card__thumb {
@@ -174,8 +176,16 @@ $blog-radius: 12px;
   transition: color 0.2s ease;
 }
 
+.project-card__arrow {
+  display: inline-block;
+  margin-left: 0.15em;
+  opacity: 0.5;
+  font-weight: 400;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
 .project-card__desc {
-  margin: 0.3em 0 0.6em;
+  margin: 0.3em 0 0.1em;
   font-size: 0.74em;
   line-height: 1.5;
   color: var(--global-text-color-light);
@@ -183,14 +193,6 @@ $blog-radius: 12px;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
-}
-
-.project-card__links {
-  margin-top: auto;
-  display: flex;
-  gap: 1em;
-  font-size: 0.74em;
-  font-weight: 600;
 }
 
 /* Cover image inside a post */
