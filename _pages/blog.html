@@ -1,0 +1,52 @@
+---
+permalink: /blog/
+title: "Blog"
+layout: archive
+author_profile: true
+---
+
+{% include base_path %}
+
+<p class="blog-intro">Research notes and side projects.</p>
+
+<h2 class="blog-section"><span>Research Notes</span></h2>
+
+<div class="note-list">
+{% for note in site.posts %}
+  <a class="note-row" href="{{ base_path }}{{ note.url }}">
+    {% if note.header.teaser %}
+    <span class="note-row__thumb"><img src="{{ base_path }}/images/{{ note.header.teaser }}" alt="" loading="lazy"></span>
+    {% endif %}
+    <span class="note-row__body">
+      <span class="note-row__meta">
+        {{ note.date | date: "%b %-d, %Y" }}
+        {% if note.status == "draft" %}<span class="blog-badge">In progress</span>{% endif %}
+      </span>
+      <span class="note-row__title">{{ note.title }}</span>
+      <span class="note-row__excerpt">{{ note.excerpt | strip_html | strip }}</span>
+    </span>
+    <span class="note-row__arrow" aria-hidden="true">→</span>
+  </a>
+{% endfor %}
+</div>
+
+<h2 class="blog-section"><span>Playground</span></h2>
+<p class="blog-section__sub">Small things I built with AI.</p>
+
+<div class="project-grid">
+{% for p in site.data.projects %}
+  <div class="project-card">
+    <a class="project-card__thumb" href="{{ p.url }}" aria-label="Open {{ p.title }}">
+      <img src="{{ base_path }}/images/{{ p.image }}" alt="" loading="lazy">
+    </a>
+    <div class="project-card__body">
+      <a class="project-card__title" href="{{ p.url }}">{{ p.title }}</a>
+      <p class="project-card__desc">{{ p.description }}</p>
+      <div class="project-card__links">
+        <a href="{{ p.url }}">Open ↗</a>
+        {% if p.repo %}<a href="{{ p.repo }}">Code</a>{% endif %}
+      </div>
+    </div>
+  </div>
+{% endfor %}
+</div>
