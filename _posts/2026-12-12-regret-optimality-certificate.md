@@ -2,7 +2,7 @@
 title: "Regret as an Optimality Certificate for Stochastic Optimization"
 permalink: /blog/regret-optimality-certificate/
 date: 2026-12-12
-excerpt: "Confidence bounds for an SGD solution, and why their gap is the average regret."
+excerpt: "Connecting online learning regret to statistical optimality certification."
 header:
   teaser: notes/regret-certificate.svg   # cover image used on /blog/
 tags:
@@ -14,6 +14,7 @@ comments: false
 ---
 
 # Regret as an Optimality Certificate for Stochastic Optimization
+{: .note-title}
 
 {::nomarkdown}
 {% raw %}
@@ -396,7 +397,7 @@ tightness.</p>
 <ol class="note-refs">
 <li>W.-K. Mak, D. P. Morton, and R. K. Wood. Monte Carlo bounding techniques for determining solution quality in stochastic programs. <em>Operations Research Letters</em>, 24(1–2):47–56, 1999.</li>
 <li>G. Lan, A. Nemirovski, and A. Shapiro. Validation analysis of mirror descent stochastic approximation method. <em>Mathematical Programming</em>, 134(2):425–458, 2012.</li>
-<li>F. Orabona. <em>A Modern Introduction to Online Learning</em>. <a href="https://arxiv.org/abs/1912.13213">arXiv:1912.13213</a>, 2019.</li>
+<li>F. Orabona. <em>A Modern Introduction to Online Learning</em>. arXiv:1912.13213, 2019.</li>
 </ol>
 </div>
 {% endraw %}
