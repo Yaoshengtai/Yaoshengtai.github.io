@@ -327,8 +327,8 @@ html[data-theme="dark"] {
   margin: -0.4em 0 1.2em;
   font-size: 0.8em;
 
-  a { text-decoration: none; color: var(--global-text-color-light); }
-  a:hover { color: var(--global-link-color); }
+  a { text-decoration: none !important; color: var(--global-text-color-light) !important; }
+  a:hover { color: var(--global-link-color) !important; }
 }
 
 .reading-refs {
