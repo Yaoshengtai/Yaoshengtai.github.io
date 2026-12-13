@@ -1,39 +1,31 @@
-# Reading list shown at /reading-list/ (hidden page, not in the nav).
-# Add a topic by copying a block; add a paper by adding an item under papers.
-# time is in minutes.
-- topic: "Edge of Stability"
+# Reading list (hidden pages, not in the nav).
+# Each topic is a card on /reading-list/ and opens /reading-list/<slug>/.
+# To add a topic: add a block here AND a page in _pages/ (copy reading-edge-of-stability.html).
+- slug: edge-of-stability
+  title: "Edge of Stability"
+  image: notes/edge-of-stability.svg
   papers:
     - title: "Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability"
+      authors: "Jeremy M. Cohen, Simran Kaur, Yuanzhi Li, J. Zico Kolter, Ameet Talwalkar"
+      venue: "International Conference on Learning Representations (ICLR), 2021"
       url: https://arxiv.org/abs/2103.00065
-      authors: "Cohen et al."
-      venue: "ICLR 2021"
-      why: "开山之作，建立问题意识。"
-      time: 30
     - title: "Self-Stabilization: The Implicit Bias of Gradient Descent at the Edge of Stability"
+      authors: "Alex Damian, Eshaan Nichani, Jason D. Lee"
+      venue: "International Conference on Learning Representations (ICLR), 2023"
       url: https://arxiv.org/abs/2209.15594
-      authors: "Damian et al."
-      venue: "ICLR 2023"
-      why: "理解 EoS 的数学机制、三阶展开与隐式曲率约束。"
-      time: 120
     - title: "Understanding Optimization in Deep Learning with Central Flows"
+      authors: "Jeremy M. Cohen, Alex Damian, Ameet Talwalkar, J. Zico Kolter, Jason D. Lee"
+      venue: "International Conference on Learning Representations (ICLR), 2025"
       url: https://arxiv.org/abs/2410.24206
-      authors: "Cohen, Damian et al."
-      venue: "ICLR 2025"
-      why: "理解 effective dynamics，以及 GD 和 adaptive optimizers 的长期行为。"
-      time: 150
     - title: "Exact Mean Square Linear Stability Analysis for SGD"
+      authors: "Rotem Mulayoff, Tomer Michaeli"
+      venue: "Conference on Learning Theory (COLT), 2024"
       url: https://arxiv.org/abs/2306.07850
-      authors: "Mulayoff & Michaeli"
-      venue: "COLT 2024"
-      why: "随机稳定性的数学基础，与你的 stochastic optimization 背景直接相关。"
-      time: 90
     - title: "SGD at the Edge of Stability: The Stochastic Sharpness Gap"
+      authors: "Fangshuo Liao, Afroditi Kolomvaki, Anastasios Kyrillidis"
+      venue: "arXiv preprint arXiv:2604.21016, 2026"
       url: https://arxiv.org/abs/2604.21016
-      authors: "Liao et al."
-      venue: "2026"
-      why: "了解 stochastic self-stabilization 的最新理论，避免提出已经被解决的问题。"
-      time: 90
     - title: "A Defense of the Quadratic Model"
+      authors: "Alexandru Meterez, Pranav Ajit Nair, Depen Morwani, Cengiz Pehlevan, Sham Kakade, Alex Damian"
+      venue: "arXiv preprint arXiv:2607.21716, 2026"
       url: https://arxiv.org/abs/2607.21716
-      authors: "Meterez et al."
-      venue: "2026"
