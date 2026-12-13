@@ -1,0 +1,24 @@
+---
+permalink: /reading-list/edge-of-stability/
+title: "Edge of Stability"
+layout: archive
+author_profile: true
+sitemap: false
+noindex: true
+reading_topic: edge-of-stability
+---
+
+{% include base_path %}
+{% assign topic = site.data.reading | where: "slug", page.reading_topic | first %}
+
+<p class="reading-back"><a href="{{ base_path }}/reading-list/">← Reading List</a></p>
+
+<ol class="reading-refs">
+{% for p in topic.papers %}
+  <li>
+    <a class="reading-refs__title" href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>
+    <span class="reading-refs__authors">{{ p.authors }}</span>
+    <span class="reading-refs__venue">{{ p.venue }}</span>
+  </li>
+{% endfor %}
+</ol>
