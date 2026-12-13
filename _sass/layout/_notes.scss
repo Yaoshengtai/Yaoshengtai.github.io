@@ -219,3 +219,95 @@ html[data-theme="dark"] {
   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7em; }
   .project-card__desc { -webkit-line-clamp: 4; }
 }
+
+/* ---------- Note (post) body: typesetting for math notes ---------- */
+
+.note-byline {
+  margin: -0.6em 0 1.8em;
+  font-size: 0.85em;
+  color: var(--global-text-color-light);
+}
+
+.note-body {
+  line-height: 1.7;
+
+  h2 {
+    margin: 2.2em 0 0.6em;
+    padding-bottom: 0.3em;
+    font-size: 1.3em;
+    border-bottom: 1px solid var(--global-border-color);
+  }
+
+  h3 {
+    margin: 1.8em 0 0.5em;
+    font-size: 1.08em;
+  }
+
+  .header-section-number {
+    margin-right: 0.45em;
+    color: var(--global-text-color-light);
+    font-weight: 400;
+  }
+
+  .note-lead { margin-right: 0.2em; }
+
+  /* long display equations scroll sideways instead of overflowing on phones */
+  mjx-container[display="true"] {
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-width: 100%;
+    padding: 0.2em 0;
+  }
+
+  ul { margin-bottom: 1em; }
+}
+
+/* booktabs-style table */
+.note-table {
+  overflow-x: auto;
+  margin: 1.4em 0 1.6em;
+
+  table {
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    border: 0;
+    border-top: 1.5px solid var(--global-text-color);
+    border-bottom: 1.5px solid var(--global-text-color);
+    font-size: 0.85em;
+  }
+
+  caption {
+    caption-side: bottom;
+    padding-top: 0.7em;
+    font-size: 0.9em;
+    color: var(--global-text-color-light);
+    text-align: center;
+  }
+
+  .note-caption-label { font-weight: 600; }
+
+  th, td {
+    padding: 0.75em 0.9em;
+    border: 0;
+    text-align: left;
+    vertical-align: middle;
+    background: transparent;
+  }
+
+  thead { background: transparent; border: 0; }
+
+  thead th {
+    border-bottom: 1px solid var(--global-text-color);
+    font-weight: 600;
+  }
+
+  tbody tr { border: 0; }
+}
+
+.note-refs {
+  font-size: 0.85em;
+  padding-left: 1.6em;
+
+  li { margin-bottom: 0.6em; }
+}
