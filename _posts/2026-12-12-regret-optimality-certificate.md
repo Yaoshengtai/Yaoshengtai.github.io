@@ -11,6 +11,8 @@ read_time: false
 share: false
 related: false
 comments: false
+# PDF: to replace it, upload a file with the same name at
+# https://github.com/Yaoshengtai/Yaoshengtai.github.io/upload/master/files/notes
 ---
 
 # Regret as an Optimality Certificate for Stochastic Optimization
@@ -27,8 +29,7 @@ Certification</h2>
 <p>Consider the stochastic optimization problem <span
 class="math display">\[v^* := \min_{x \in X} f(x),
     \qquad
-    f(x) := \mathbb{E}_{\xi}[F(x,\xi)],
-    \tag{1}\]</span> where <span class="math inline">\(X \subseteq
+    f(x) := \mathbb{E}_{\xi}[F(x,\xi)],\]</span> where <span class="math inline">\(X \subseteq
 \mathbb{R}^d\)</span> is a compact convex set and <span
 class="math inline">\(f\)</span> is convex. Note that convexity is
 required only for the expected objective <span
@@ -61,8 +62,7 @@ class="math display">\[\begin{array}{c}
     \end{array}\]</span> where the oracle satisfies <span
 class="math display">\[\mathbb{E}_{\xi}[F(x,\xi)] = f(x),
     \qquad
-    \mathbb{E}_{\xi}[G(x,\xi)] \in \partial f(x).
-    \tag{2}\]</span></p>
+    \mathbb{E}_{\xi}[G(x,\xi)] \in \partial f(x).\]</span></p>
 <p>Much of stochastic optimization focuses on obtaining an approximate
 solution <span class="math inline">\(\hat{x}_N\)</span> using <span
 class="math inline">\(N\)</span> oracle calls, together with a
@@ -79,8 +79,7 @@ bounds <span class="math inline">\(L_N\)</span> and <span
 class="math inline">\(U_N\)</span> such that <span
 class="math display">\[\mathbb{P}\left(
         L_N \leq v^* \leq f(\hat{x}_N) \leq U_N
-    \right) \geq 1-\alpha?
-    \tag{3}\]</span> In particular, with probability at least <span
+    \right) \geq 1-\alpha?\]</span> In particular, with probability at least <span
 class="math inline">\(1-\alpha\)</span>, <span
 class="math display">\[0\leq f(\hat{x}_N)-v^*\leq U_N-L_N.\]</span></p>
 <p>An informative certificate must therefore satisfy two
