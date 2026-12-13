@@ -1,0 +1,32 @@
+---
+permalink: /reading-list/
+title: "Reading List"
+layout: archive
+author_profile: true
+sitemap: false
+noindex: true
+# Hidden page: not linked from the navigation. Papers live in _data/reading.yml.
+---
+
+{% for topic in site.data.reading %}
+{% assign total = 0 %}{% for p in topic.papers %}{% if p.time %}{% assign total = total | plus: p.time %}{% endif %}{% endfor %}
+<section class="reading-card">
+  <header class="reading-card__head">
+    <h2 class="reading-card__title">{{ topic.topic }}</h2>
+    <span class="reading-card__meta">{{ topic.papers.size }} papers{% if total > 0 %} · {% assign h = total | divided_by: 60 %}{% assign m = total | modulo: 60 %}{% if h > 0 %}{{ h }} h{% endif %}{% if m > 0 %} {{ m }} min{% endif %}{% endif %}</span>
+  </header>
+  <ol class="reading-list">
+  {% for p in topic.papers %}
+    <li class="reading-item">
+      <span class="reading-item__num">{{ forloop.index }}</span>
+      <div class="reading-item__body">
+        <a class="reading-item__title" href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>
+        <div class="reading-item__by">{{ p.authors }}{% if p.venue %} · {{ p.venue }}{% endif %}</div>
+        {% if p.why %}<div class="reading-item__why">{{ p.why }}</div>{% endif %}
+      </div>
+      {% if p.time %}<span class="reading-item__time">{% if p.time >= 60 %}{% assign h = p.time | divided_by: 60.0 %}{{ h | round: 1 | remove: ".0" }} h{% else %}{{ p.time }} min{% endif %}</span>{% endif %}
+    </li>
+  {% endfor %}
+  </ol>
+</section>
+{% endfor %}
